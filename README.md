@@ -2,7 +2,7 @@
 
 Software engineer in Rajkot, India. I build and measure AI systems in real operations, to prove how people and intelligent systems do their best work together.
 
-**Now:** building OCOS (Operational Cognition OS), which shows who owns each piece of work across people and AI agents, where it's stuck, and whether it's improving; and writing an open method for measuring that work.
+**Now:** building OCOS and an open method for measuring how people and AI systems work together. More at [kevinmenpara.com](https://kevinmenpara.com/).
 
 **Portfolio:** [kevinmenpara.com](https://kevinmenpara.com/) · **Résumé:** [on the site](https://kevinmenpara.com/resume/) · **LinkedIn:** [kevin-menpara](https://www.linkedin.com/in/kevin-menpara-b7379322a/) · **Email:** kevinmenpara2208@gmail.com
 
