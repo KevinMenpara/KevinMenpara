@@ -8,7 +8,7 @@ Software engineer in Rajkot, India. I build and measure AI systems in real opera
 
 ### Work I'm proud of
 
-- **Error-resolving system, Improwised Technology (2024).** An LLM-powered system that diagnoses Kubernetes infrastructure errors: Robusta alerts flow through a message queue to Python workers, Outlines structures the prompts, and an LLM proxy routes them to Llama. Errors were resolved 34% faster, and the queue made the system 70% more reliable. [Case study](https://kevinmenpara.com/work/ers/)
+- **Error-resolving system, Improwised Technology (2024).** An LLM system for Kubernetes errors: it groups Robusta alerts, finds the root cause with RAG over past incidents and community cheat sheets, fixes the safe errors itself through connectors that only allow pre-approved commands, and sends risky ones to DevOps on Slack. On a test suite of about 3,000 failing environments it was 34% faster than DevOps engineers from incident to fix, and 70% higher on a combined reliability score of about 10 KPIs. Ran on a fine-tuned, quantized Llama 3 8B in-house. [Case study](https://kevinmenpara.com/work/ers/)
 - **RITAAwards, Rovren Technology (2023).** Registration and verification platform for an IT industry association's awards, used by 1,000+ people. Built on ToolJet, PostgreSQL, PostgREST and AWS S3, with AES-256 encryption for applicant data. [Case study](https://kevinmenpara.com/work/rita-awards/)
 - **GeoPanap (2023).** Land-lease and environmental-compliance platform for a semi-government agency: customers, leases, minerals, clearances and pollution-control records with expiry tracking. PostgreSQL with versioned migrations, PostgREST, ToolJet and S3. [Case study](https://kevinmenpara.com/work/geopanap/)
 
