@@ -14,9 +14,9 @@ Software engineer in Rajkot, India. I build and measure AI systems in real opera
 
 ### Public projects
 
-- [**Git & GitHub Path**](https://kevinmenpara.github.io/git-github-learning/): a free, step-by-step guide to Git and GitHub. 48 topics in 16 phases plus a command cheat sheet, with topic search and copyable commands. Next.js on GitHub Pages. [Source](https://github.com/KevinMenpara/git-github-learning)
-- [**Placebook**](https://kmenpara-placebook.onrender.com/): MERN app for sharing places with photos and maps. JWT auth, OpenStreetMap, uploads stored in MongoDB, deployed on Render. [Source](https://github.com/KevinMenpara/Placebook-public)
-- [**Student Registration System**](https://kmenpara-srs.onrender.com/): team course project (IT314, DA-IICT). I owned deployment: GitHub Actions CI, Heroku, and now Render with a demo account. [Source](https://github.com/KevinMenpara/Student-Registration-System)
+- [**Git & GitHub Path**](https://git-github-guide.kevinmenpara.com/): a free, step-by-step guide to Git and GitHub. 48 topics in 16 phases plus a command cheat sheet, with topic search and copyable commands. Next.js on GitHub Pages. [Source](https://github.com/KevinMenpara/git-github-learning)
+- [**Placebook**](https://placebook.kevinmenpara.com/): MERN app for sharing places with photos and maps. JWT auth, OpenStreetMap, uploads stored in MongoDB, API on Render, front end on GitHub Pages. [Source](https://github.com/KevinMenpara/Placebook-public)
+- [**Student Registration System**](https://srs.kevinmenpara.com/): team course project (IT314, DA-IICT). I owned deployment: GitHub Actions CI, Heroku, and now Render with a demo account. [Source](https://github.com/KevinMenpara/Student-Registration-System)
 - [**PayMe**](https://github.com/KevinMenpara/PaymentGateway): Django sign-up with email two-factor verification and PDF receipts, hardened in a security review (hashed passwords, private receipts, tested).
 
 ### Tools I use
